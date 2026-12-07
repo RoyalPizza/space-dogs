@@ -1,0 +1,51 @@
+keys,en
+comms.incoming,INCOMING TRANSMISSION
+comms.skip,FIRE: NEXT    PAUSE: SKIP
+name.ace,ACE
+name.big_tom,BIG TOM
+name.purrcilla,PURRCILLA
+name.clawson,SGT. CLAWSON
+name.pix,PIX
+name.purr,PURR
+name.pix_and_purr,PIX & PURR
+name.whiskers,EMPEROR WHISKERS
+intro.big_tom.1,"Well, well. A little puppy, a long way from his kennel."
+intro.big_tom.2,Big Tom. Hand over the bones and nobody gets a bath.
+intro.big_tom.3,Ha! These bones belong to the Feline Fleet now. Come and fetch them!
+intro.big_tom.4,"Fetch? Oh, I'm GREAT at fetch."
+intro.yarn_queen.1,You dare enter my royal space? Uncivilised mutt.
+intro.yarn_queen.2,Your Majesty. You've got something stuck in your fur.
+intro.yarn_queen.3,"That is DESIGNER YARN! Guards, shred him!"
+intro.yarn_queen.4,Guess I struck a nerve.
+intro.scratch_post_fortress.1,"Attention, dog! This fortress has never fallen. NEVER!"
+intro.scratch_post_fortress.2,"Sergeant, it's a scratching post with guns."
+intro.scratch_post_fortress.3,"A scratching post with VERY BIG guns! All turrets, open fire!"
+intro.twin_siamese.1,"Look, Purr, it's the dog..."
+intro.twin_siamese.2,...the one who beat Clawson.
+intro.twin_siamese.3,We'll do this together.
+intro.twin_siamese.4,"Two cats, one dog. Sounds fair to me."
+intro.emperor_whiskers.1,"So, Commander Barkley. You chewed through my entire fleet."
+intro.emperor_whiskers.2,"It's over, Whiskers. Every bone goes home."
+intro.emperor_whiskers.3,"You will find, dog, that I have nine lives. And I have used NONE of them."
+intro.emperor_whiskers.4,"Then I'll just have to be nine times better. Good Boy, full power!"
+bark.ace.down,I'm not done yet!
+bark.big_tom.phase_2,"You'll pay for that, mutt!"
+bark.big_tom.phase_3,Nobody scratches Big Tom's paint job!
+bark.big_tom.near_death,"Impossible! A DOG?!"
+bark.big_tom.hot_dog,Hot dogs? HOT DOGS?!
+bark.yarn_queen.phase_2,My ARMS! Do you know what those cost?
+bark.yarn_queen.phase_3,"Off with his tail! Off with ALL of it!"
+bark.yarn_queen.near_death,This is a royal UNRAVELLING!
+bark.yarn_queen.hot_dog,Ew! Mustard on the royal yarn!
+bark.scratch_post_fortress.phase_2,Turret down! Hold the line!
+bark.scratch_post_fortress.phase_3,"Last turret! Give it everything, soldier!"
+bark.scratch_post_fortress.near_death,"Abandon post! I repeat, ABANDON POST!"
+bark.scratch_post_fortress.hot_dog,Incoming wieners! Take cover!
+bark.twin_siamese.phase_2,"Pix?! Pix! You'll pay for that!"
+bark.twin_siamese.phase_3,"Purr's in overdrive now, dog!"
+bark.twin_siamese.near_death,We should have stayed home and napped...
+bark.twin_siamese.hot_dog,Is that... relish?! Disgusting!
+bark.emperor_whiskers.phase_2,"That was only my first life, dog."
+bark.emperor_whiskers.phase_3,"ENOUGH! Feel the full fury of the Feline Fleet!"
+bark.emperor_whiskers.near_death,"My whiskers! My beautiful whiskers!"
+bark.emperor_whiskers.hot_dog,"Hot dogs. On MY flagship. How DARE you."

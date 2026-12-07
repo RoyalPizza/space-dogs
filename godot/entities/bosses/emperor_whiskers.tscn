@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://entities/bosses/emperor_whiskers.gd" id="1_boss"]
+[ext_resource type="Script" path="res://art/bosses/emperor_whiskers_art.gd" id="2_art"]
+[ext_resource type="Script" path="res://art/bullets/laser_beam_art.gd" id="3_beam"]
+
+[node name="EmperorWhiskers" type="Node2D"]
+script = ExtResource("1_boss")
+
+[node name="Art" type="Node2D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2_art")
+
+[node name="Beam" type="Node2D" parent="."]
+unique_name_in_owner = true
+visible = false
+position = Vector2(0, 292)
+script = ExtResource("3_beam")

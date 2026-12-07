@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/enemies/enemy_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"laser_lynx"
+hp = 3
+points = 200
+speed = 300.0
+drop_chance = 0.16
+fire_interval = 3.0
+radius = 36.0
+scene_path = "res://entities/enemies/laser_lynx.tscn"

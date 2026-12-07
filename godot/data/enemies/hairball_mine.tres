@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/enemies/enemy_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"hairball_mine"
+hp = 1
+points = 30
+speed = 120.0
+drop_chance = 0.05
+fire_interval = 0.0
+radius = 28.0
+scene_path = "res://entities/enemies/hairball_mine.tscn"

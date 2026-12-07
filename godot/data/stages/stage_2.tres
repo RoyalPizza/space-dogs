@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://data/stages/stage_data.gd" id="1_stage"]
+[ext_resource type="Script" path="res://data/stages/wave_data.gd" id="2_wave"]
+
+[sub_resource type="Resource" id="wave_1"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("....YY....", "..KKKKKK..", ".KKKKKKKK.")
+entry = 1
+mines = 0
+
+[sub_resource type="Resource" id="wave_2"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..YY..YY..", ".TTTTTTTT.", "KKKKKKKKKK")
+entry = 3
+mines = 0
+
+[sub_resource type="Resource" id="wave_3"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("...YYYY...", "TTTTTTTTTT", ".KKKKKKKK.")
+entry = 2
+mines = 0
+
+[sub_resource type="Resource" id="wave_4"]
+script = ExtResource("2_wave")
+layout = PackedStringArray(".YY.YY.YY.", "..TTTTTT..", "KKKKKKKKKK", "KKKKKKKKKK")
+entry = 0
+mines = 0
+
+[resource]
+script = ExtResource("1_stage")
+number = 2
+name_key = "stage.asteroid_yard.name"
+intro_key = "stage.asteroid_yard.intro"
+music = &"stage_theme_a"
+backdrop_path = "res://art/backgrounds/asteroid_yard_art.gd"
+waves = Array[ExtResource("2_wave")]([SubResource("wave_1"), SubResource("wave_2"), SubResource("wave_3"), SubResource("wave_4")])
+boss_id = &"yarn_queen"
+dive_interval = 2.1
+formation_fire_interval = 0.95
+aggression = 0.95

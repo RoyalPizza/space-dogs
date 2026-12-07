@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/bosses/boss_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"yarn_queen"
+hp = 300
+points = 10000
+name_key = "boss.yarn_queen.name"
+pilot_key = "boss.yarn_queen.pilot"
+scene_path = "res://entities/bosses/yarn_queen.tscn"
+portrait_path = "res://art/portraits/purrcilla_portrait_art.gd"
+intro_path = "res://cutscenes/yarn_queen_intro_cutscene.gd"

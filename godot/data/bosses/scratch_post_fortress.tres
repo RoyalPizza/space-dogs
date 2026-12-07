@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/bosses/boss_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"scratch_post_fortress"
+hp = 280
+points = 15000
+name_key = "boss.scratch_post_fortress.name"
+pilot_key = "boss.scratch_post_fortress.pilot"
+scene_path = "res://entities/bosses/scratch_post_fortress.tscn"
+portrait_path = "res://art/portraits/clawson_portrait_art.gd"
+intro_path = "res://cutscenes/scratch_post_fortress_intro_cutscene.gd"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/enemies/enemy_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"kitten_drone"
+hp = 1
+points = 50
+speed = 460.0
+drop_chance = 0.08
+fire_interval = 1.6
+radius = 30.0
+scene_path = "res://entities/enemies/kitten_drone.tscn"

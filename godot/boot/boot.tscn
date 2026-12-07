@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://boot/boot.gd" id="1_boot"]
+[ext_resource type="Environment" path="res://art/neon_environment.tres" id="2_env"]
+
+[node name="Boot" type="Node"]
+script = ExtResource("1_boot")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("2_env")
+
+[node name="Screens" type="Node" parent="."]
+unique_name_in_owner = true
+process_mode = 1
+
+[node name="Fade" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="Fader" type="ColorRect" parent="Fade"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

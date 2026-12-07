@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://data/stages/stage_data.gd" id="1_stage"]
+[ext_resource type="Script" path="res://data/stages/wave_data.gd" id="2_wave"]
+
+[sub_resource type="Resource" id="wave_1"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("...LLLL...", "KKKKKKKKKK", ".KKKKKKKK.")
+entry = 0
+mines = 0
+
+[sub_resource type="Resource" id="wave_2"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..SS..SS..", ".TTTTTTTT.", "KKKKKKKKKK")
+entry = 2
+mines = 0
+
+[sub_resource type="Resource" id="wave_3"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("L.L.SS.L.L", "..YYYYYY..", "TTTTTTTTTT")
+entry = 3
+mines = 0
+
+[sub_resource type="Resource" id="wave_4"]
+script = ExtResource("2_wave")
+layout = PackedStringArray(".SSLLLLSS.", "YY.TTTT.YY", "KKKKKKKKKK", "KKKKKKKKKK")
+entry = 1
+mines = 0
+
+[resource]
+script = ExtResource("1_stage")
+number = 3
+name_key = "stage.litter_nebula.name"
+intro_key = "stage.litter_nebula.intro"
+music = &"stage_theme_b"
+backdrop_path = "res://art/backgrounds/litter_nebula_art.gd"
+waves = Array[ExtResource("2_wave")]([SubResource("wave_1"), SubResource("wave_2"), SubResource("wave_3"), SubResource("wave_4")])
+boss_id = &"scratch_post_fortress"
+dive_interval = 1.85
+formation_fire_interval = 0.85
+aggression = 1.1

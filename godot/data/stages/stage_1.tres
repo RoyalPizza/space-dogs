@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://data/stages/stage_data.gd" id="1_stage"]
+[ext_resource type="Script" path="res://data/stages/wave_data.gd" id="2_wave"]
+
+[sub_resource type="Resource" id="wave_1"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..KKKKKK..", ".KKKKKKKK.")
+entry = 0
+mines = 0
+
+[sub_resource type="Resource" id="wave_2"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..TTTTTT..", "KKKKKKKKKK")
+entry = 1
+mines = 0
+
+[sub_resource type="Resource" id="wave_3"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("...TTTT...", ".TTTTTTTT.", "KKKKKKKKKK")
+entry = 2
+mines = 0
+
+[sub_resource type="Resource" id="wave_4"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..TTKKTT..", ".KKTTTTKK.", "KKKKKKKKKK")
+entry = 3
+mines = 0
+
+[resource]
+script = ExtResource("1_stage")
+number = 1
+name_key = "stage.moon_park.name"
+intro_key = "stage.moon_park.intro"
+music = &"stage_theme_a"
+backdrop_path = "res://art/backgrounds/moon_park_art.gd"
+waves = Array[ExtResource("2_wave")]([SubResource("wave_1"), SubResource("wave_2"), SubResource("wave_3"), SubResource("wave_4")])
+boss_id = &"big_tom"
+dive_interval = 2.5
+formation_fire_interval = 1.1
+aggression = 0.8

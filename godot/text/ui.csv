@@ -1,0 +1,52 @@
+keys,en
+ui.press_start,PRESS FIRE TO START
+ui.presents,A DOGS VS CATS ADVENTURE
+ui.tagline,DOGS VS CATS · IN SPACE
+ui.skip,PRESS ANY KEY
+ui.start,START GAME
+ui.high_scores,HIGH SCORES
+ui.options,OPTIONS
+ui.quit,QUIT
+ui.back,BACK
+ui.resume,RESUME
+ui.quit_to_menu,QUIT TO MENU
+ui.paused,PAUSED
+ui.music_volume,MUSIC VOLUME
+ui.sfx_volume,SOUND VOLUME
+ui.screen_shake,SCREEN SHAKE
+ui.fullscreen,FULLSCREEN
+ui.on,ON
+ui.off,OFF
+ui.rank,RANK
+ui.name,NAME
+ui.score,SCORE
+ui.game_over,GAME OVER
+ui.final_score,FINAL SCORE
+ui.stage_reached,STAGE REACHED: %d
+ui.new_high_score,NEW HIGH SCORE!
+ui.enter_initials,ENTER YOUR INITIALS
+ui.initials_help,UP/DOWN: LETTER   LEFT/RIGHT: MOVE   FIRE: OK
+ui.retry,RETRY
+ui.main_menu,MAIN MENU
+ui.victory,VICTORY!
+ui.bones_home,EVERY BONE IS HOME
+ui.ace_line,"Good work, Good Boy. Let's go home."
+ui.continue,PRESS FIRE TO CONTINUE
+ui.controls,MOVE: WASD / ARROWS   FIRE: SPACE   BOMB: SHIFT   PAUSE: ESC
+ui.hp,HP
+ui.lives,LIVES
+ui.bombs,BOMBS
+ui.score_label,SCORE
+ui.hi_score,HI-SCORE
+ui.shield,SHIELD
+ui.extra_life,EXTRA LIFE!
+ui.credits_title,SPACE DOGS
+ui.credits_1,STARRING
+ui.credits_2,COMMANDER ACE BARKLEY
+ui.credits_3,AND THE GOOD BOY
+ui.credits_4,VILLAINS
+ui.credits_5,BIG TOM · QUEEN PURRCILLA · SERGEANT CLAWSON
+ui.credits_6,PIX & PURR · EMPEROR WHISKERS
+ui.credits_7,MADE BY CLAUDE FOR A FRIEND
+ui.credits_8,"ART, MUSIC & CODE GENERATED WITH AI"
+ui.credits_9,THANKS FOR PLAYING!

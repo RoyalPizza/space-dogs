@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://data/stages/stage_data.gd" id="1_stage"]
+[ext_resource type="Script" path="res://data/stages/wave_data.gd" id="2_wave"]
+
+[sub_resource type="Resource" id="wave_1"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("LLL....LLL", "SSSSSSSSSS", "KKKKKKKKKK")
+entry = 3
+mines = 3
+
+[sub_resource type="Resource" id="wave_2"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("YYY.YY.YYY", "TTTTTTTTTT", "TTTTTTTTTT")
+entry = 2
+mines = 4
+
+[sub_resource type="Resource" id="wave_3"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("SSLLLLLLSS", "..YYYYYY..", "KKKKKKKKKK", "KKKKKKKKKK")
+entry = 1
+mines = 5
+
+[sub_resource type="Resource" id="wave_4"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("LSLSLSLSLS", "YYYYYYYYYY", "TTTTTTTTTT", "KKKKKKKKKK")
+entry = 0
+mines = 6
+
+[resource]
+script = ExtResource("1_stage")
+number = 5
+name_key = "stage.mothership.name"
+intro_key = "stage.mothership.intro"
+music = &"final_stage_theme"
+backdrop_path = "res://art/backgrounds/mothership_art.gd"
+waves = Array[ExtResource("2_wave")]([SubResource("wave_1"), SubResource("wave_2"), SubResource("wave_3"), SubResource("wave_4")])
+boss_id = &"emperor_whiskers"
+dive_interval = 1.25
+formation_fire_interval = 0.6
+aggression = 1.4

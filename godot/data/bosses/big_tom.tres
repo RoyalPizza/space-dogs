@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/bosses/boss_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"big_tom"
+hp = 320
+points = 5000
+name_key = "boss.big_tom.name"
+pilot_key = "boss.big_tom.pilot"
+scene_path = "res://entities/bosses/big_tom.tscn"
+portrait_path = "res://art/portraits/big_tom_portrait_art.gd"
+intro_path = "res://cutscenes/big_tom_intro_cutscene.gd"

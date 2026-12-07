@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/bosses/boss_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"twin_siamese"
+hp = 380
+points = 20000
+name_key = "boss.twin_siamese.name"
+pilot_key = "boss.twin_siamese.pilot"
+scene_path = "res://entities/bosses/twin_siamese.tscn"
+portrait_path = "res://art/portraits/pix_and_purr_portrait_art.gd"
+intro_path = "res://cutscenes/twin_siamese_intro_cutscene.gd"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BossData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/bosses/boss_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"emperor_whiskers"
+hp = 580
+points = 25000
+name_key = "boss.emperor_whiskers.name"
+pilot_key = "boss.emperor_whiskers.pilot"
+scene_path = "res://entities/bosses/emperor_whiskers.tscn"
+portrait_path = "res://art/portraits/emperor_whiskers_portrait_art.gd"
+intro_path = "res://cutscenes/emperor_whiskers_intro_cutscene.gd"

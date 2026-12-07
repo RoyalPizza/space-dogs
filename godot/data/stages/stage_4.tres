@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://data/stages/stage_data.gd" id="1_stage"]
+[ext_resource type="Script" path="res://data/stages/wave_data.gd" id="2_wave"]
+
+[sub_resource type="Resource" id="wave_1"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..LLLLLL..", "TTTTTTTTTT")
+entry = 2
+mines = 3
+
+[sub_resource type="Resource" id="wave_2"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("SS..YY..SS", ".TTTTTTTT.", "KKKKKKKKKK")
+entry = 3
+mines = 4
+
+[sub_resource type="Resource" id="wave_3"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("..L.SS.L..", "YYYY..YYYY", "TTTTTTTTTT", ".KKKKKKKK.")
+entry = 0
+mines = 4
+
+[sub_resource type="Resource" id="wave_4"]
+script = ExtResource("2_wave")
+layout = PackedStringArray("L.SSSSSS.L", ".YYYYYYYY.", "TTTTTTTTTT", "KKKKKKKKKK")
+entry = 1
+mines = 6
+
+[resource]
+script = ExtResource("1_stage")
+number = 4
+name_key = "stage.catnip_storm.name"
+intro_key = "stage.catnip_storm.intro"
+music = &"stage_theme_b"
+backdrop_path = "res://art/backgrounds/catnip_storm_art.gd"
+waves = Array[ExtResource("2_wave")]([SubResource("wave_1"), SubResource("wave_2"), SubResource("wave_3"), SubResource("wave_4")])
+boss_id = &"twin_siamese"
+dive_interval = 1.55
+formation_fire_interval = 0.75
+aggression = 1.25

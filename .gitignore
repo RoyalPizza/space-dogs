@@ -1,0 +1,16 @@
+# Test results and other generated output.
+build/
+godot/tools/out/
+
+# Exported game builds.
+export/
+exports/
+
+# Editor and OS clutter.
+.vscode/
+.idea/
+*.tmp
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

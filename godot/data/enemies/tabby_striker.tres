@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/enemies/enemy_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"tabby_striker"
+hp = 2
+points = 80
+speed = 520.0
+drop_chance = 0.1
+fire_interval = 1.1
+radius = 34.0
+scene_path = "res://entities/enemies/tabby_striker.tscn"

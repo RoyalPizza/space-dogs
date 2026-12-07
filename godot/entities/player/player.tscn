@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://entities/player/player.gd" id="1_player"]
+[ext_resource type="Script" path="res://art/player/good_boy_art.gd" id="2_art"]
+[ext_resource type="Script" path="res://art/effects/shield_bubble_art.gd" id="3_shield"]
+[ext_resource type="Script" path="res://art/pickups/pup_wingman_art.gd" id="4_wingman"]
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_player")
+
+[node name="Wingman" type="Node2D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("4_wingman")
+
+[node name="Art" type="Node2D" parent="."]
+unique_name_in_owner = true
+script = ExtResource("2_art")
+
+[node name="Shield" type="Node2D" parent="."]
+unique_name_in_owner = true
+scale = Vector2(0.8, 0.8)
+script = ExtResource("3_shield")

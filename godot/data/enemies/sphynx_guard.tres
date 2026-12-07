@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EnemyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/enemies/enemy_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = &"sphynx_guard"
+hp = 5
+points = 300
+speed = 340.0
+drop_chance = 0.22
+fire_interval = 1.4
+radius = 44.0
+scene_path = "res://entities/enemies/sphynx_guard.tscn"

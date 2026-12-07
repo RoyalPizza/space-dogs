@@ -1,0 +1,28 @@
+keys,en
+stage.moon_park.name,MOON PARK
+stage.moon_park.intro,Those cats took our bones. Let's get them back!
+stage.asteroid_yard.name,ASTEROID YARD
+stage.asteroid_yard.intro,"Rocks everywhere. Stay sharp, Good Boy."
+stage.litter_nebula.name,LITTER NEBULA
+stage.litter_nebula.intro,Smells like a litter box out here. Hold your breath.
+stage.catnip_storm.name,CATNIP STORM
+stage.catnip_storm.intro,"Lightning ahead. Cats love this stuff, I don't."
+stage.mothership.name,THE MOTHERSHIP
+stage.mothership.intro,"This is it. Every bone in the galaxy is on that ship."
+boss.big_tom.name,BIG TOM
+boss.big_tom.pilot,BIG TOM
+boss.yarn_queen.name,THE YARN QUEEN
+boss.yarn_queen.pilot,QUEEN PURRCILLA
+boss.scratch_post_fortress.name,SCRATCH POST FORTRESS
+boss.scratch_post_fortress.pilot,SERGEANT CLAWSON
+boss.twin_siamese.name,TWIN SIAMESE
+boss.twin_siamese.pilot,PIX & PURR
+boss.emperor_whiskers.name,EMPEROR WHISKERS
+boss.emperor_whiskers.pilot,EMPEROR WHISKERS
+ace.name,ACE
+hud.stage,STAGE %d
+hud.wave,WAVE %d/%d
+hud.warning,WARNING
+hud.boss_approaching,BOSS APPROACHING
+hud.stage_clear,STAGE CLEAR
+hud.paused,PAUSED
