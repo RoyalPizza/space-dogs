@@ -1,7 +1,7 @@
 extends Node
 ## Debug cheats and launch options. Debug builds only; release builds ignore all of this.
 ## Launch options (after --): --stage <n> --boss --seed <n> --god --give <pickup>
-##   --timescale <x> --skip-menu --scenario <file> --shot <seconds> <file.png> (screenshot, then quit)
+##   --timescale <x> --skip-menu --mute-music --scenario <file> --shot <seconds> <file.png> (screenshot, then quit)
 
 const AUTOPILOT_PATH := "res://tests/autopilot/autopilot.gd"
 
@@ -51,6 +51,9 @@ func _ready() -> void:
 				i += 1
 			"--skip-menu":
 				is_skip_menu = true
+			"--mute-music":
+				# For trailer and video capture: sound effects only.
+				AudioServer.set_bus_mute(AudioServer.get_bus_index(&"Music"), true)
 			"--hold":
 				# Holds an input action down for the whole run, like a player would.
 				Input.action_press(StringName(value))
