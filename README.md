@@ -75,6 +75,13 @@ Enemies sometimes drop upgrades. Fly into them to collect them.
 
 Weapon upgrades stack: Hot Dog Cannon plus Spread Shot fires a fan of 5 hot dogs.
 
+## Status
+
+The whole game is playable from the splash screen to the victory credits, and the tests pass.
+Balance has only been tuned by the autopilot so far, and there is no export build yet: you need
+Godot installed to play. Open issues are in [docs/handoff.md](docs/handoff.md) and
+[TASKS.md](TASKS.md).
+
 ## Development
 
 The design is in [docs/design.md](docs/design.md) and the task list in [TASKS.md](TASKS.md).
@@ -87,6 +94,7 @@ Debug builds take options after `--`, for example `godot --path godot -- --stage
 | Option | Does |
 | --- | --- |
 | `--stage <n>` | Start on stage n, skipping the menu |
+| `--skip-menu` | Skip the menus and start stage 1 |
 | `--boss` | Skip straight to the stage's boss |
 | `--god` | Can't take damage |
 | `--give <pickup>` | Start with an upgrade (`hot_dog_cannon`, `spread_shot`, `rapid_fire`, `pup_wingman`, `shield`) |
@@ -94,6 +102,7 @@ Debug builds take options after `--`, for example `godot --path godot -- --stage
 | `--timescale <x>` | Speed the game up or slow it down |
 | `--autopilot` | A bot plays the game through real input |
 | `--hold <action>` | Hold an input action down (e.g. `fire`) |
+| `--mute-music` | Mute the music, keep sound effects (for video capture) |
 | `--shot <seconds> <file.png>` | Save a screenshot after some seconds, then quit |
 
 ### Tests
